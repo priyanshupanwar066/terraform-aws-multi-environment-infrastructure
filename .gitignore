@@ -3,3 +3,12 @@ terraform.tfstate.backup
 terraform.tfstate
 .terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/linux_amd64/terraform-provider-aws_v6.75.0_x5
 terra-key-ec2
+
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+*.pem
+*.key
+terra-key-ec2
