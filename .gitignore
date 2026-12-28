@@ -12,3 +12,4 @@ crash.log
 *.pem
 *.key
 terra-key-ec2
+.terraform/
